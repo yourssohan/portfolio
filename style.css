@@ -1,0 +1,99 @@
+/* SohanCreates Portfolio Stylesheet
+    Theme: Lime Green & Orange (Zorox Reference)
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --lime-bg: #e2f1a6;
+    --orange-primary: #ff7d44;
+    --dark-text: #0b2521;
+    --off-white: #f8f7f2;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--off-white);
+    color: var(--dark-text);
+    overflow-x: hidden;
+}
+
+/* Container Styles */
+.lime-container {
+    background-color: var(--lime-bg);
+    border-radius: 40px;
+}
+
+.card-white {
+    background: white;
+    border-radius: 30px;
+    padding: 40px;
+    transition: all 0.4s ease;
+}
+
+.card-white:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+/* Navigation Styles */
+.nav-capsule {
+    background-color: var(--lime-bg);
+    border-radius: 999px;
+    padding: 8px 32px;
+}
+
+/* Button Styles */
+.btn-orange {
+    background-color: var(--orange-primary);
+    color: white;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-orange:hover {
+    transform: scale(1.05) rotate(-1deg);
+    filter: brightness(1.1);
+    box-shadow: 0 15px 30px rgba(255, 125, 68, 0.3);
+}
+
+/* Progress Bars */
+.progress-bar {
+    height: 6px;
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--orange-primary);
+    border-radius: 10px;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 1.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.aos-animate .progress-fill {
+    transform: scaleX(1);
+}
+
+/* Animation Utilities */
+.reveal-text {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+.float-anim {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Perspective for GSAP Tilt */
+.order-2 {
+    perspective: 1000px;
+}
